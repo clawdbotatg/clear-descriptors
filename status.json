@@ -253,10 +253,10 @@
       "note": "For Instant Wallet's Ladder app (12-06): its steps are orders switched on by the Safe. The order's id is a hash: the words can't say its price. Not linted with erc7730, not on a wedgie, no registry PR yet."
     },
     "registry/cow-protocol/calldata-ComposableCoW.json": {
-      "what": "CoW repeating orders (TWAP) in ComposableCoW: start, stop, on Ethereum and Base",
+      "what": "CoW standing orders in ComposableCoW (TWAP, stop loss): place, remove, on Ethereum and Base",
       "stage": "draft",
       "show": true,
-      "note": "For Instant Wallet's Daily app. The terms are one packed field: the card can't say the amounts. What bounds a plan is the approval, which is exact."
+      "note": "For Instant Wallet's Daily and Stop loss apps. The terms are one packed field: the card can't say the amounts. What bounds an order is the approval, which is exact."
     }
   },
   "hide": {},

@@ -25,7 +25,7 @@
   "display": {
     "formats": {
       "createWithContext((address handler,bytes32 salt,bytes staticInput) params,address factory,bytes data,bool dispatch)": {
-        "intent": "Start a repeating CoW order",
+        "intent": "Place a standing CoW order",
         "fields": [
           {
             "path": "params.handler",
@@ -36,16 +36,11 @@
                 "contract"
               ]
             }
-          },
-          {
-            "path": "params.staticInput",
-            "label": "Terms",
-            "format": "raw"
           }
         ]
       },
       "create((address handler,bytes32 salt,bytes staticInput) params,bool dispatch)": {
-        "intent": "Start a repeating CoW order",
+        "intent": "Place a standing CoW order",
         "fields": [
           {
             "path": "params.handler",
@@ -56,16 +51,11 @@
                 "contract"
               ]
             }
-          },
-          {
-            "path": "params.staticInput",
-            "label": "Terms",
-            "format": "raw"
           }
         ]
       },
       "remove(bytes32 singleOrderHash)": {
-        "intent": "Stop a repeating CoW order",
+        "intent": "Remove a standing CoW order",
         "fields": [
           {
             "path": "singleOrderHash",
