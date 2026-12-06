@@ -27,7 +27,7 @@ Stages: **draft** (here only) → **pr** (open on the registry) → **merged** (
 | `registry/spark/calldata-sUSDC-8453.json` | Spark Savings USDC (ERC-4626) on chain 8453 | pr | [#3190](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3190) | ours |
 | `registry/safe/calldata-AnySafe.json` | Safe approveHash on any Safe: an owner Safe approves another Safe's tx on chain | draft | — | ours |
 | `registry/morpho/calldata-MorphoBlue.json` | Morpho Blue, short: plain intents (Borrow, Put up collateral, Repay, Take back collateral, Lend, Withdraw); the market's tokens, oracle and rate model hidden (the amounts name the tokens); max loan-to-value kept; shares only when used | pr | [#3226](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3226) | ours |
-| `registry/weth/calldata-weth.json` | WETH wrap/unwrap on Base and Optimism (0x4200…0006), beside Ethereum's | pr | [#3225](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3225) | ours |
+| `registry/weth/calldata-weth.json` | WETH wrap/unwrap on Base and Optimism (0x4200…0006), beside Ethereum's | merged | [#3225](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3225) | registry's |
 | `registry/ens/calldata-ETHRegistrar-v2.json` | ENS v2 name registration (commit, register; pays in USDC) | pr | [#3224](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3224) | ours |
 | `registry/ens/calldata-ReverseRegistrar.json` | ENS primary name (setName) | pr | [#3224](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3224) | ours |
 | `registry/ens/calldata-VerifiableFactory.json` | ENS v2 factory deployProxy (makes a name's resolver) | pr | [#3224](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3224) | ours |
@@ -37,14 +37,15 @@ Stages: **draft** (here only) → **pr** (open on the registry) → **merged** (
 | `registry/relay/calldata-RelayRouter.json` | Relay router: multicall (swap or bridge) and its four cleanup functions | pr | [#3222](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3222) | ours |
 | `registry/relay/calldata-RelayApprovalProxy.json` | Relay approval proxy transferAndMulticall | pr | [#3222](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3222) | ours |
 | `registry/0x/calldata-Settler.json` | 0x Settler execute: receive at least, receiver. Today's feature-2 Settler per chain (0x Deployer ownerOf(2)); goes stale when 0x redeploys (wedgie-dev docs/PLAN-REDEPLOYED-CONTRACTS.md) | pr | [#3228](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3228) | ours |
-| `registry/llamapay/calldata-LlamaPay-USDC-1.json` | LlamaPay USDC streams on Ethereum (deposit, withdraw, start/pause/cancel/change a stream) | pr | [#3227](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3227) | ours |
+| `registry/llamapay/calldata-LlamaPay-USDC-1.json` | LlamaPay USDC streams on Ethereum (deposit, withdraw, start/pause/cancel/change a stream) | merged | [#3227](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3227) | registry's |
 | `registry/compound/calldata-CometWETHv3.json` | Compound v3 WETH market: supply, withdraw, on Ethereum and Base | pr | [#3229](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3229) | ours |
 | `registry/metamask/calldata-MetaSwap.json` | MetaMask swap router (9 chains): send, receive at least, route | pr | [#3230](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3230) | ours |
 | `registry/metamask/calldata-MetaBridge.json` | MetaMask bridge router (9 chains): send, to chain, route | pr | [#3230](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3230) | ours |
-| `registry/uniswap/calldata-Permit2.json` | Permit2 approve: spender, amount (max = Unlimited), until when | pr | [#3231](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3231) | ours |
-| `registry/circle/calldata-TokenMessengerV2.json` | Circle CCTP V2 USDC bridge (6 chains): amount, destination domain, recipient, max fee | pr | [#3234](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3234) | ours |
+| `registry/uniswap/calldata-Permit2.json` | Permit2 approve: spender, amount (max = Unlimited), until when | merged | [#3231](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3231) | registry's |
+| `registry/circle/calldata-TokenMessengerV2.json` | Circle CCTP V2 USDC bridge (6 chains): amount, destination domain, recipient, max fee | merged | [#3234](https://github.com/ethereum/clear-signing-erc7730-registry/pull/3234) | registry's |
 | `registry/swft/calldata-SwftSwap.json` | SWFT cross-chain swap: the registry's, notes cut to 32 bytes | draft | — | ours |
 | `registry/base/calldata-OptimismPortal2.json` | Base OptimismPortal2 (L1 deposits): the registry's, note cut to 32 bytes | draft | — | ours |
+| `registry/cow-protocol/calldata-GPv2Settlement.json` | CoW Protocol settlement: switch an order on or off (setPreSignature), cancel one for good (invalidateOrder), on 7 networks | draft | — | ours |
 
 ## Hidden by hand
 
@@ -131,7 +132,7 @@ A function graded F (its screen says something untrue or unreadable) isn't shown
 
 | | Files |
 |---|---|
-| calldata descriptors | 638 |
+| calldata descriptors | 677 |
 | audited (Cyfrin) | 164 |
 | graded by clear-review | 738 |
 | with an F function | 68 |

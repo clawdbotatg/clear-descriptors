@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../specs/erc7730-tests-v2.schema.json",
+  "descriptor": "../calldata-GPv2Settlement.json",
+  "tests": [
+    {
+      "description": "Switch an order on - chain 1 (tx 0xfed7d4e8c3f685bea9e60b8ffa2a25510ebff2d05a9703bd1929188c9653ca72)",
+      "rawTx": "0x02f9010e0172830186a0840c0ccb1482d527949008d19f58aabd9ed0d60971565aa8510560ab4180b8a4ec6cb13f000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000038d47e3647b0f1ffa8e6678390474c4093226e79b3723c5dd484fb6a3bd8f9103aa140265ac0a55c49ad4373cdc92bfa8baf41f4596b14c9af0000000000000000c001a0b13efa8bfdf15d18ef90540f340bb35e03d4c78944709b5c85a187ecd59b7361a01930882dc854f5495f5bf3f1270584cba244922915a251fbd48a6512ac28c188",
+      "expected": {
+        "intent": "Switch a CoW order on or off",
+        "owner": "CoW Protocol",
+        "fields": [
+          {
+            "label": "Order",
+            "value": "0xd47e3647b0f1ffa8e6678390474c4093226e79b3723c5dd484fb6a3bd8f9103aa140265ac0a55c49ad4373cdc92bfa8baf41f4596b14c9af"
+          },
+          {
+            "label": "On",
+            "value": "true"
+          }
+        ]
+      }
+    }
+  ]
+}

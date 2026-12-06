@@ -130,7 +130,7 @@
     },
     "registry/weth/calldata-weth.json": {
       "what": "WETH wrap/unwrap on Base and Optimism (0x4200\u20260006), beside Ethereum's",
-      "stage": "pr",
+      "stage": "merged",
       "show": true,
       "note": "Unwrap after a Borrow of ETH read 'can't read this' on the wedgie (Austin, 10-31)",
       "pr": 3225
@@ -194,7 +194,7 @@
     },
     "registry/llamapay/calldata-LlamaPay-USDC-1.json": {
       "what": "LlamaPay USDC streams on Ethereum (deposit, withdraw, start/pause/cancel/change a stream)",
-      "stage": "pr",
+      "stage": "merged",
       "pr": 3227,
       "show": true,
       "note": "Top \u26a0\ufe0f on wedgie.dev/api/misses (11-14)"
@@ -222,14 +222,14 @@
     },
     "registry/uniswap/calldata-Permit2.json": {
       "what": "Permit2 approve: spender, amount (max = Unlimited), until when",
-      "stage": "pr",
+      "stage": "merged",
       "show": true,
       "note": "4,161 mainnet txs a week (11-14), no calldata descriptor",
       "pr": 3231
     },
     "registry/circle/calldata-TokenMessengerV2.json": {
       "what": "Circle CCTP V2 USDC bridge (6 chains): amount, destination domain, recipient, max fee",
-      "stage": "pr",
+      "stage": "merged",
       "show": true,
       "note": "The registry's descriptor lists only Polygon; same contract on Ethereum, Optimism, Base, Arbitrum, Linea (Sourcify-verified). ~6,700 mainnet txs a week (11-15).",
       "pr": 3234
@@ -245,6 +245,12 @@
       "stage": "draft",
       "show": true,
       "note": "Same as SWFT: a 140-byte note made the wedgie skip the file. 709 mainnet txs a week (11-16)."
+    },
+    "registry/cow-protocol/calldata-GPv2Settlement.json": {
+      "what": "CoW Protocol settlement: switch an order on or off (setPreSignature), cancel one for good (invalidateOrder), on 7 networks",
+      "stage": "draft",
+      "show": true,
+      "note": "For Instant Wallet's Ladder app (12-06): its steps are orders switched on by the Safe. The order's id is a hash: the words can't say its price. Not linted with erc7730, not on a wedgie, no registry PR yet."
     }
   },
   "hide": {},

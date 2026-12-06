@@ -1,0 +1,74 @@
+{
+  "$schema": "../../specs/erc7730-v2.schema.json",
+  "context": {
+    "$id": "GPv2Settlement",
+    "contract": {
+      "deployments": [
+        {
+          "chainId": 1,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        },
+        {
+          "chainId": 100,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        },
+        {
+          "chainId": 137,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        },
+        {
+          "chainId": 8453,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        },
+        {
+          "chainId": 42161,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        },
+        {
+          "chainId": 43114,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        },
+        {
+          "chainId": 56,
+          "address": "0x9008D19f58AAbD9eD0D60971565AA8510560ab41"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "owner": "CoW Protocol",
+    "contractName": "GPv2Settlement",
+    "info": {
+      "url": "https://cow.fi"
+    }
+  },
+  "display": {
+    "formats": {
+      "setPreSignature(bytes orderUid,bool signed)": {
+        "intent": "Switch a CoW order on or off",
+        "fields": [
+          {
+            "path": "orderUid",
+            "label": "Order",
+            "format": "raw"
+          },
+          {
+            "path": "signed",
+            "label": "On",
+            "format": "raw"
+          }
+        ]
+      },
+      "invalidateOrder(bytes orderUid)": {
+        "intent": "Cancel a CoW order for good",
+        "fields": [
+          {
+            "path": "orderUid",
+            "label": "Order",
+            "format": "raw"
+          }
+        ]
+      }
+    }
+  }
+}
