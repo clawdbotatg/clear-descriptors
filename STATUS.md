@@ -46,6 +46,7 @@ Stages: **draft** (here only) → **pr** (open on the registry) → **merged** (
 | `registry/swft/calldata-SwftSwap.json` | SWFT cross-chain swap: the registry's, notes cut to 32 bytes | draft | — | ours |
 | `registry/base/calldata-OptimismPortal2.json` | Base OptimismPortal2 (L1 deposits): the registry's, note cut to 32 bytes | draft | — | ours |
 | `registry/cow-protocol/calldata-GPv2Settlement.json` | CoW Protocol settlement: switch an order on or off (setPreSignature), cancel one for good (invalidateOrder), on 7 networks | draft | — | ours |
+| `registry/cow-protocol/calldata-ComposableCoW.json` | CoW repeating orders (TWAP) in ComposableCoW: start, stop, on Ethereum and Base | draft | — | ours |
 
 ## Hidden by hand
 

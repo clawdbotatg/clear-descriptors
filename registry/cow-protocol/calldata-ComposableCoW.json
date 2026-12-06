@@ -1,0 +1,79 @@
+{
+  "$schema": "../../specs/erc7730-v2.schema.json",
+  "context": {
+    "$id": "ComposableCoW",
+    "contract": {
+      "deployments": [
+        {
+          "chainId": 1,
+          "address": "0xfdaFc9d1902f4e0b84f65F49f244b32b31013b74"
+        },
+        {
+          "chainId": 8453,
+          "address": "0xfdaFc9d1902f4e0b84f65F49f244b32b31013b74"
+        }
+      ]
+    }
+  },
+  "metadata": {
+    "owner": "CoW Protocol",
+    "contractName": "ComposableCoW",
+    "info": {
+      "url": "https://cow.fi"
+    }
+  },
+  "display": {
+    "formats": {
+      "createWithContext((address handler,bytes32 salt,bytes staticInput) params,address factory,bytes data,bool dispatch)": {
+        "intent": "Start a repeating CoW order",
+        "fields": [
+          {
+            "path": "params.handler",
+            "label": "Kind of order",
+            "format": "addressName",
+            "params": {
+              "types": [
+                "contract"
+              ]
+            }
+          },
+          {
+            "path": "params.staticInput",
+            "label": "Terms",
+            "format": "raw"
+          }
+        ]
+      },
+      "create((address handler,bytes32 salt,bytes staticInput) params,bool dispatch)": {
+        "intent": "Start a repeating CoW order",
+        "fields": [
+          {
+            "path": "params.handler",
+            "label": "Kind of order",
+            "format": "addressName",
+            "params": {
+              "types": [
+                "contract"
+              ]
+            }
+          },
+          {
+            "path": "params.staticInput",
+            "label": "Terms",
+            "format": "raw"
+          }
+        ]
+      },
+      "remove(bytes32 singleOrderHash)": {
+        "intent": "Stop a repeating CoW order",
+        "fields": [
+          {
+            "path": "singleOrderHash",
+            "label": "Order",
+            "format": "raw"
+          }
+        ]
+      }
+    }
+  }
+}
