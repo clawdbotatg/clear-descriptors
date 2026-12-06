@@ -31,7 +31,8 @@
   "registry/swft/calldata-SwftSwap.json",
   "registry/base/calldata-OptimismPortal2.json",
   "registry/cow-protocol/calldata-GPv2Settlement.json",
-  "registry/cow-protocol/calldata-ComposableCoW.json"
+  "registry/cow-protocol/calldata-ComposableCoW.json",
+  "registry/safe/calldata-AllowanceModule.json"
  ],
  "hide": [
   {

@@ -257,6 +257,12 @@
       "stage": "draft",
       "show": true,
       "note": "For Instant Wallet's Daily and Stop loss apps. The terms are one packed field: the card can't say the amounts. What bounds an order is the approval, which is exact."
+    },
+    "registry/safe/calldata-AllowanceModule.json": {
+      "what": "Safe's AllowanceModule v0.1.0 (spending limits): give, end, take an allowance, on Ethereum and Base",
+      "stage": "draft",
+      "show": true,
+      "note": "For Instant Wallet's Allowance app. A payment to a relayer (paymentToken, payment) is not shown: the app always sends none."
     }
   },
   "hide": {},
